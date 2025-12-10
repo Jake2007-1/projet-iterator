@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Iterator;
 
 public class Main {
     public static void main(String[] args) {
@@ -39,6 +40,18 @@ public class Main {
 
         }
         System.out.println(l2b);
+        //utilisation d'un itérateur
+        ArrayList<String> l3 = new ArrayList<>(base);
+        Iterator<String> it = l3.iterator();
+
+        while (it.hasNext()){
+            String s = it.next();
+            if (s.equals("X"))
+                it.remove();
+        }
+
+        System.out.println(l3);
+
     }
 
 }
